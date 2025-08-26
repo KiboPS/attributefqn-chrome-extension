@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Payload Interceptor",
+  "version": "1.0",
+  "description": "An extension to intercept and modify network request payloads.",
+  "permissions": [
+    "webRequest",
+    "webRequestBlocking"
+  ],
+  "host_permissions": [
+    "https://t39863.sandbox.mozu.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://t28945.tp2.mozu.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "match_about_blank": true
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["interceptor.js"],
+      "matches": ["https://t28945.tp2.mozu.com/*"]
+    }
+  ]
+}
