@@ -35,7 +35,8 @@ This extension modifies API responses from the `/admin/form-to-get/app/productVa
 
 ### Test the Extension
 
-1. Navigate to the target domain: `https://t28945.tp2.mozu.com/`
+1. Configure the target domain in the `manifest.json`
+2. Navigate to the target domain: `https://{{tenantId}}.{{tenantPod}}.mozu.com/`
 2. Open Chrome DevTools (F12)
 3. Check the Console tab for:
    - "Isolated world script is running." (from content script)
@@ -79,7 +80,7 @@ if(ignoreList.indexOf(property.attributeFqn.toLowerCase()) == -1 ) {
 
 The extension requires:
 - `webRequest` and `webRequestBlocking` permissions for intercepting requests
-- Host permissions for `https://t39863.sandbox.mozu.com/*` and `https://t28945.tp2.mozu.com/*`
+- Host permissions for`https://t28945.tp2.mozu.com/*`
 
 ## Development Notes
 

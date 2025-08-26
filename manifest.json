@@ -8,7 +8,7 @@
     "webRequestBlocking"
   ],
   "host_permissions": [
-    "https://t39863.sandbox.mozu.com/*"
+    "https://t28945.tp2.mozu.com/*"
   ],
   "background": {
     "service_worker": "background.js"
